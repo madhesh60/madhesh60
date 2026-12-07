@@ -1,6 +1,6 @@
 # Madhesh
 
-I study information technology and work mainly on computer vision, language models, and retrieval. I often learn by building a small version of something I’ve read about. Implementing a tokenizer in Python, for example, helped me understand how a model’s vocabulary takes shape before training even begins.
+I study information technology, with a focus on computer vision and language models. I’m interested in how models learn from images and text, and I explore those ideas by building software. I also contribute to open-source projects, where I work with other developers on tools and documentation.
 
 ## Current work
 
